@@ -1,0 +1,39 @@
+{
+  "name": "@raven-studio/pdf-size-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency local PDF size & bloat auditor: inspects page count, raster & AutoCAD SHX annotation bloat, USCIS 12MB / Gmail 25MB / PACER 50MB feasibility, and generates ready-to-run Ghostscript (gs) and qpdf commands.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://pdf2gb.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/raven-studio/pdf-size-audit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/raven-studio/pdf-size-audit/issues"
+  },
+  "keywords": [
+    "pdf",
+    "ghostscript",
+    "qpdf",
+    "autocad",
+    "shx",
+    "uscis",
+    "pacer",
+    "gmail",
+    "cli",
+    "compression"
+  ],
+  "bin": {
+    "pdf-size-audit": "./bin/pdf-size-audit.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}
